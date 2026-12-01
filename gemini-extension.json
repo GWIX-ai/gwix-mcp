@@ -1,0 +1,10 @@
+{
+  "name": "gwix",
+  "version": "1.0.3",
+  "description": "Curated market intelligence for AI with citations: pay, hiring, workforce, government economic data.",
+  "mcpServers": {
+    "gwix": {
+      "httpUrl": "https://api.gwix.ai/mcp"
+    }
+  }
+}
