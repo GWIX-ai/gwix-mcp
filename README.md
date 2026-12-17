@@ -85,6 +85,7 @@ Add this to your client's MCP settings (in Cursor, `~/.cursor/mcp.json`). Your c
 | `talent_supply_report` | An occupation's talent pool size and worker movement |
 | `workforce_turnover_report` | Quits, separations and tenure from official statistics |
 | `workforce_representation_report` | Aggregate gender representation in an occupation or industry |
+| `get_differentials` | Shift, charge and preceptor pay differentials for US nurses and clinical roles in a state |
 
 **Lookups and raw data**
 
