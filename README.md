@@ -11,6 +11,7 @@ This repository holds the public configuration for the hosted GWIX MCP server: c
 |---|---|
 | Server address | `https://api.gwix.ai/mcp` (streamable HTTP) |
 | Free sample, no account | `https://api.gwix.ai/mcp/sample` (data about six months behind, a few questions a day) |
+| GitHub MCP Registry | [GWIX on GitHub MCP Registry](https://github.com/mcp?search=gwix) |
 | Official MCP Registry | [`ai.gwix/gwix`](https://registry.modelcontextprotocol.io/v0.1/servers?search=gwix) |
 | Setup guide | https://gwix.ai/mcp |
 | API reference | https://api.gwix.ai/docs |
